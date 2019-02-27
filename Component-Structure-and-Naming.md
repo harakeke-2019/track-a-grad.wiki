@@ -1,5 +1,5 @@
 # Components we'll need
-##MVP
+## MVP
 ### Student Dashboard
 * `<StudenDashboard />`
 * `<Nav />`
