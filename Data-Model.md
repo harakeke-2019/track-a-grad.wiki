@@ -1,7 +1,7 @@
 # Data Model
 
-## Diagram
+Diagram
 
-## Tables
+Tables
 
 See EDAME
