@@ -16,6 +16,6 @@
 ### Sign in
 * `<SignIn />`
 
-##Stretch
+## Stretch
 ### Register
 * `<Register />`
