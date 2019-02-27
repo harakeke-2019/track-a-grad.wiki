@@ -1,13 +1,3 @@
-.
-.
-+--client
-|   +--components
-|   |   +--App.jsx
-|   +--index.js
-+-- server
-|   +--public
-|   |    +--index.html
-
 ~> tree -d /proc/self/
 /proc/self/
 |-- attr
