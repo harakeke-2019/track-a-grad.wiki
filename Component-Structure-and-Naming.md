@@ -4,13 +4,13 @@
 ### Student Dashboard
 * `<StudentDashboard />`
 * `<Nav />`
-* `<Header />`
+* `<DashBoardHeader />`
 * `<Info />`
 * `<ContactForm />`
 
 ### Student Feed
-* `<Student />`
-* `<Header />`
+* `<StudentFeed />`
+* `<FeedHeader />`
 * `<StudentProfile />`
 * `<Description />`
 
