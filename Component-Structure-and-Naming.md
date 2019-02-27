@@ -2,7 +2,7 @@
 ## MVP
 * `<App />`
 ### Student Dashboard
-* `<StudenDashboard />`
+* `<StudentDashboard />`
 * `<Nav />`
 * `<Header />`
 * `<Info />`
