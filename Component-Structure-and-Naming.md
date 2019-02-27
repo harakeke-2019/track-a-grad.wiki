@@ -1,4 +1,5 @@
 # Components we'll need
+* `<App />`
 ## MVP
 ### Student Dashboard
 * `<StudenDashboard />`
