@@ -2,7 +2,7 @@
 
 Diagram
 
-![Database](https://i.imgur.com/OPolhdp.jpg)
+![Database](https://imgur.com/jzf4MkT)
 
 Tables
 
