@@ -1,7 +1,7 @@
 # Data Model
 
 Diagram
-![Database diagram](https://imgur.com/a/vOROV4I)
+![Database diagram](https://imgur.com/OPolhdp)
 
 Tables
 
