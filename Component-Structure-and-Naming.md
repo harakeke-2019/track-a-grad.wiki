@@ -1,17 +1,17 @@
 # Components we'll need
 ## MVP
 * `<App />`
-### Student Dashboard
-* `<StudentDashboard />`
+### Graduate Dashboard
+* `<GraduateDashboard />`
 * `<Nav />`
 * `<DashBoardHeader />`
 * `<Info />`
 * `<ContactForm />`
 
-### Student Feed
-* `<StudentFeed />`
+### Graduate Feed
+* `<GraduateFeed />`
 * `<FeedHeader />`
-* `<StudentProfile />`
+* `<GraduateProfile />`
 * `<Description />`
 
 ### Sign in
