@@ -1,7 +1,7 @@
 # Data Model
 
 Diagram
-![Database Diagram](C:\Users\dlutt\Downloads\Database Diagram.jpg)
+![Database diagram](https://imgur.com/a/vOROV4I)
 
 Tables
 
